@@ -132,7 +132,7 @@ The actual accuracy is displayed when the program runs.
 
 Python & Machine Learning Enthusiast
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/hooriaahmad213-dotcom
 
 ---
 
